@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+    <main style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:24px auto;">
+        <h1>Adivina el número (1 a 10)</h1>
+        <p id="instructions">Tienes 3 intentos efectivos. Ingresa números válidos entre 1 y 10.</p>
+        <div id="messages" aria-live="polite" style="margin-top:12px;padding:8px;border:1px solid #ddd;border-radius:4px;min-height:40px;"></div>
+        <div id="record" style="margin-top:8px;font-weight:600;">Victorias: 0 | Derrotas: 0</div>
+        <div style="margin-top:12px;">
+            <strong>Historial de intentos:</strong>
+            <ul id="history" style="margin-top:8px;padding-left:20px;"></ul>
+        </div>
+    </main>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
